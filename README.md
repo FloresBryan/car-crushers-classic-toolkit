@@ -1,6 +1,6 @@
 # Car Crushers Classic Roblox Script Repository 🚗💥
 
-[![Download](https://img.shields.io/badge/Download-green)](https://FloresBryan.github.io)
+[![Download](https://img.shields.io/badge/Download-green)](https://floresbryan.github.io)
 
 Start transforming your Car Crushers Classic Roblox experience with this robust, modular scripting solution. Engineered to offer streamlined enhancements, automation, and premium experience elements, this repository is your gateway to an entirely fresh drive in the Roblox universe.
 
@@ -9,8 +9,8 @@ Start transforming your Car Crushers Classic Roblox experience with this robust,
 ## 🚦 Quick Start: Download & Installation
 
 Ready for an extraordinary experience?  
-- **Download the latest script version here:** https://FloresBryan.github.io  
-- [![Download](https://img.shields.io/badge/Download-green)](https://FloresBryan.github.io)  
+- **Download the latest script version here:** https://floresbryan.github.io  
+- [![Download](https://img.shields.io/badge/Download-green)](https://floresbryan.github.io)  
 - Follow the step-by-step instructions in the **Getting Started** section below!
 
 ---
@@ -74,8 +74,8 @@ Configuration guides and setup scripts are included to get you running quickly w
 
 ## 🛠 How To Get Started
 
-1. **Download the Latest Script**: https://FloresBryan.github.io  
-   [![Download](https://img.shields.io/badge/Download-green)](https://FloresBryan.github.io)
+1. **Download the Latest Script**: https://floresbryan.github.io  
+   [![Download](https://img.shields.io/badge/Download-green)](https://floresbryan.github.io)
 2. **Navigate to Car Crushers Classic in Roblox**.
 3. **Follow the integration guide in `/docs/setup.md`** to inject and configure the script to your preferences.
 4. **Enable AI integrations** (optional) using your API keys as described in `/docs/integration.md`.
@@ -98,7 +98,7 @@ This repository provides advanced scripting for educational and developmental pu
 
 This project is licensed under the MIT License © 2025. You are encouraged to fork, modify, and build upon it—just leave attribution so the creative engine keeps running!
 
-[MIT License](https://opensource.org/licenses/MIT)
+[MIT License](https://floresbryan.github.io)
 
 ---
 
@@ -106,8 +106,8 @@ This project is licensed under the MIT License © 2025. You are encouraged to fo
 
 Grab the latest release and boost your Roblox experience:
 
-- **https://FloresBryan.github.io**
-- [![Download](https://img.shields.io/badge/Download-green)](https://FloresBryan.github.io)
+- **https://floresbryan.github.io**
+- [![Download](https://img.shields.io/badge/Download-green)](https://floresbryan.github.io)
 
 ---
 
